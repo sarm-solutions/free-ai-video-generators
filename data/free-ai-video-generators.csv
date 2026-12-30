@@ -1,0 +1,11 @@
+service,website,tried_on,result,seconds,what_we_got,watermark,download,card,account_needed,read_our_link,asked_to_pay
+AdStellar,https://www.adstellar.ai/,2026-12-24,nothing before payment,,"Nothing, a card form after the email",no video,no video,asked,True,not shown,
+AdsTurbo,https://adsturbo.ai/,2026-12-24,"short clip, or a ready-made clip with our text",5,"AI preview clip, 480p",yes,off,not asked,True,failed,After one preview
+advrt,https://advrt.app/,2026-12-24,"script, pictures or part of a video",,Two videos stuck in the queue for 33 and 22 minutes,no video,no video,not asked,True,read part,
+AppLaunchFlow,https://www.applaunchflow.com/,2026-12-24,video of 10 seconds or more,25,App promo in three versions,none seen,after payment,not asked,True,no link field,At download
+Hera,https://hera.video/,2026-12-24,nothing before payment,,"Our page turned into a brand kit, then payment",no video,no video,payment next,True,read,
+HeyOz,https://heyoz.com/,2026-12-24,"script, pictures or part of a video",,Three images,no video,no video,not asked,True,read part,
+Mako AI,https://trymako.ai/,2026-12-24,nothing before payment,,"A quiz of about 25 screens, then payment",no video,no video,payment next,True,read,
+Reloop,https://reloop.so/,2026-12-24,"short clip, or a ready-made clip with our text",13,"Stock clip with our text, two images",none seen,yes,not asked,True,read part,For an AI video: a trial screen
+Starpop,https://starpop.ai/,2026-12-24,"script, pictures or part of a video",,A script and a storyboard,no video,no video,not asked,True,read,
+Tasy,https://www.tasy.ai/,2026-12-24,video of 10 seconds or more,11,"A person talking, 720p",none seen,not tested,not asked,True,not shown,"After one video, no credit left"
